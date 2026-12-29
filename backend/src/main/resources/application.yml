@@ -1,0 +1,84 @@
+server:
+  port: ${PORT:8080}
+  forward-headers-strategy: framework
+
+spring:
+  application:
+    name: hideout-connect
+  datasource:
+    url: ${DATABASE_URL:jdbc:postgresql://localhost:5432/hideout_connect}
+    username: ${POSTGRES_USER:hideout}
+    password: ${POSTGRES_PASSWORD:hideout_dev_password}
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        format_sql: false
+        jdbc:
+          time_zone: UTC
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+    baseline-on-migrate: true
+  data:
+    redis:
+      host: ${REDIS_HOST:localhost}
+      port: ${REDIS_PORT:6379}
+      password: ${REDIS_PASSWORD:}
+      timeout: 3s
+  autoconfigure:
+    exclude:
+      - org.springframework.boot.autoconfigure.data.redis.RedisAutoConfiguration
+      - org.springframework.boot.autoconfigure.data.redis.RedisRepositoriesAutoConfiguration
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+    time-zone: UTC
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 12MB
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: when_authorized
+
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+    operations-sorter: method
+
+app:
+  frontend-url: ${APP_FRONTEND_URL:http://localhost:5173}
+  allowed-origins: ${APP_ALLOWED_ORIGINS:http://localhost:5173,http://127.0.0.1:5173,http://localhost:8081,http://127.0.0.1:8081}
+  cookie-secure: ${APP_COOKIE_SECURE:false}
+  cookie-same-site: ${APP_COOKIE_SAME_SITE:Lax}
+  redis:
+    enabled: ${REDIS_ENABLED:false}
+  jwt:
+    # Override JWT_SECRET in production with a Base64-encoded 256-bit+ key
+    secret: ${JWT_SECRET:SGlkZU9VVC1jb25uZWN0LWRldmVsb3BtZW50LW9ubHktc2VjcmV0LWtleS1jaGFuZ2UtaW4tcHJvZCE=}
+    access-expiration-seconds: ${JWT_ACCESS_EXPIRATION_SECONDS:900}
+    refresh-expiration-seconds: ${JWT_REFRESH_EXPIRATION_SECONDS:2592000}
+    issuer: hideout-connect
+  invitation:
+    ttl-hours: ${INVITATION_TTL_HOURS:72}
+  password-reset:
+    ttl-minutes: ${PASSWORD_RESET_TTL_MINUTES:30}
+    expose-token-in-response: false
+  rate-limit:
+    auth-requests-per-minute: ${RATE_LIMIT_AUTH_RPM:30}
+    public-requests-per-minute: ${RATE_LIMIT_PUBLIC_RPM:60}
+  call:
+    turn-urls: ${CALL_TURN_URLS:}
+    turn-shared-secret: ${CALL_TURN_SHARED_SECRET:}

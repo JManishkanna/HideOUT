@@ -1,0 +1,29 @@
+spring:
+  datasource:
+    url: ${DATABASE_URL}
+    username: ${POSTGRES_USER}
+    password: ${POSTGRES_PASSWORD}
+    driver-class-name: org.postgresql.Driver
+  h2:
+    console:
+      enabled: false
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        jdbc:
+          time_zone: UTC
+
+app:
+  cookie-secure: ${APP_COOKIE_SECURE:true}
+  cookie-same-site: ${APP_COOKIE_SAME_SITE:Lax}
+  redis:
+    enabled: ${REDIS_ENABLED:true}
+  password-reset:
+    expose-token-in-response: false
+
+logging:
+  level:
+    com.hideout: INFO
+    org.springframework.security: WARN

@@ -1,0 +1,35 @@
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/coverage/
+npm-debug.log*
+
+# Java / Maven / Backend
+backend/target/
+*.class
+*.jar
+*.war
+*.log
+
+# Local dev DB
+backend/data/
+*.mv.db
+*.trace.db
+
+# IDE & OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Playwright / test artifacts
+test-results/
+playwright-report/

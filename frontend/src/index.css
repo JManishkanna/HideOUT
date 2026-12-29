@@ -1,0 +1,528 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Theme tokens stored as space-separated RGB triplets so Tailwind opacity modifiers work everywhere. */
+:root,
+[data-theme='midnight-sanctuary'] {
+  --color-obsidian: 17 19 21;
+  --color-charcoal: 32 35 38;
+  --color-surface: 25 28 31;
+  --color-elevated: 37 41 45;
+  --color-burgundy: 120 61 75;
+  --color-burgundy-hover: 139 72 88;
+  --color-burgundy-subtle: 49 27 33;
+  --color-ivory: 240 233 223;
+  --color-ivory-muted: 184 176 164;
+  --color-ivory-subtle: 132 126 116;
+  --color-on-accent: 248 243 236;
+  --color-rose-dusty: 197 140 145;
+  --color-sage: 132 148 135;
+  --color-sage-subtle: 34 42 36;
+  --color-hairline: 46 50 54;
+  --color-glow-a: 120 61 75;
+  --color-glow-b: 132 148 135;
+  --color-glow-opacity-a: 0.12;
+  --color-glow-opacity-b: 0.06;
+  --color-shadow: 0 0 0;
+  color-scheme: dark;
+}
+
+[data-theme='candlelight-velvet'] {
+  --color-obsidian: 20 16 14;
+  --color-charcoal: 34 27 24;
+  --color-surface: 26 21 18;
+  --color-elevated: 44 35 30;
+  --color-burgundy: 155 86 58;
+  --color-burgundy-hover: 176 100 69;
+  --color-burgundy-subtle: 54 31 23;
+  --color-ivory: 242 232 220;
+  --color-ivory-muted: 192 176 160;
+  --color-ivory-subtle: 138 122 108;
+  --color-on-accent: 250 244 236;
+  --color-rose-dusty: 212 169 126;
+  --color-sage: 142 155 126;
+  --color-sage-subtle: 36 40 31;
+  --color-hairline: 54 44 38;
+  --color-glow-a: 155 86 58;
+  --color-glow-b: 212 169 126;
+  --color-glow-opacity-a: 0.14;
+  --color-glow-opacity-b: 0.06;
+  --color-shadow: 0 0 0;
+  color-scheme: dark;
+}
+
+[data-theme='forest-cabin'] {
+  --color-obsidian: 14 19 17;
+  --color-charcoal: 26 35 32;
+  --color-surface: 19 26 24;
+  --color-elevated: 34 45 41;
+  --color-burgundy: 125 78 61;
+  --color-burgundy-hover: 146 92 72;
+  --color-burgundy-subtle: 46 31 26;
+  --color-ivory: 235 231 222;
+  --color-ivory-muted: 176 181 171;
+  --color-ivory-subtle: 124 134 125;
+  --color-on-accent: 248 245 239;
+  --color-rose-dusty: 198 148 124;
+  --color-sage: 142 170 150;
+  --color-sage-subtle: 28 43 36;
+  --color-hairline: 43 56 51;
+  --color-glow-a: 94 130 110;
+  --color-glow-b: 125 78 61;
+  --color-glow-opacity-a: 0.13;
+  --color-glow-opacity-b: 0.07;
+  --color-shadow: 0 0 0;
+  color-scheme: dark;
+}
+
+[data-theme='harbor-fog'] {
+  --color-obsidian: 15 20 25;
+  --color-charcoal: 27 35 43;
+  --color-surface: 21 28 34;
+  --color-elevated: 35 45 55;
+  --color-burgundy: 125 75 90;
+  --color-burgundy-hover: 146 90 107;
+  --color-burgundy-subtle: 46 30 37;
+  --color-ivory: 234 236 239;
+  --color-ivory-muted: 175 184 194;
+  --color-ivory-subtle: 122 134 146;
+  --color-on-accent: 247 248 250;
+  --color-rose-dusty: 143 174 196;
+  --color-sage: 126 163 156;
+  --color-sage-subtle: 28 42 41;
+  --color-hairline: 45 56 67;
+  --color-glow-a: 112 145 170;
+  --color-glow-b: 125 75 90;
+  --color-glow-opacity-a: 0.12;
+  --color-glow-opacity-b: 0.08;
+  --color-shadow: 0 0 0;
+  color-scheme: dark;
+}
+
+[data-theme='morning-linen'] {
+  --color-obsidian: 245 241 234;
+  --color-charcoal: 252 249 244;
+  --color-surface: 239 233 224;
+  --color-elevated: 233 226 215;
+  --color-burgundy: 120 61 75;
+  --color-burgundy-hover: 102 50 63;
+  --color-burgundy-subtle: 238 223 225;
+  --color-ivory: 33 29 26;
+  --color-ivory-muted: 86 78 71;
+  --color-ivory-subtle: 126 116 106;
+  --color-on-accent: 251 247 242;
+  --color-rose-dusty: 148 77 88;
+  --color-sage: 78 106 84;
+  --color-sage-subtle: 225 233 224;
+  --color-hairline: 215 206 194;
+  --color-glow-a: 168 120 128;
+  --color-glow-b: 132 148 135;
+  --color-glow-opacity-a: 0.1;
+  --color-glow-opacity-b: 0.08;
+  --color-shadow: 42 32 24;
+  color-scheme: light;
+}
+
+[data-theme='rosewater-paper'] {
+  --color-obsidian: 246 242 240;
+  --color-charcoal: 253 251 250;
+  --color-surface: 239 232 230;
+  --color-elevated: 234 226 224;
+  --color-burgundy: 125 65 80;
+  --color-burgundy-hover: 106 53 66;
+  --color-burgundy-subtle: 240 225 228;
+  --color-ivory: 35 30 32;
+  --color-ivory-muted: 92 78 82;
+  --color-ivory-subtle: 132 117 121;
+  --color-on-accent: 253 249 248;
+  --color-rose-dusty: 150 86 96;
+  --color-sage: 78 106 94;
+  --color-sage-subtle: 224 234 229;
+  --color-hairline: 218 206 204;
+  --color-glow-a: 180 125 135;
+  --color-glow-b: 128 156 144;
+  --color-glow-opacity-a: 0.12;
+  --color-glow-opacity-b: 0.07;
+  --color-shadow: 48 32 36;
+  color-scheme: light;
+}
+
+/* --- Romantic Collection --- */
+
+[data-theme='wine-and-roses'] {
+  --color-obsidian: 23 14 18;
+  --color-charcoal: 39 23 30;
+  --color-surface: 30 18 23;
+  --color-elevated: 50 30 39;
+  --color-burgundy: 143 56 76;
+  --color-burgundy-hover: 165 68 90;
+  --color-burgundy-subtle: 60 24 35;
+  --color-ivory: 244 236 234;
+  --color-ivory-muted: 201 181 182;
+  --color-ivory-subtle: 148 124 127;
+  --color-on-accent: 252 246 245;
+  --color-rose-dusty: 216 154 164;
+  --color-sage: 143 156 144;
+  --color-sage-subtle: 36 42 38;
+  --color-hairline: 61 38 47;
+  --color-glow-a: 143 56 76;
+  --color-glow-b: 216 154 164;
+  --color-glow-opacity-a: 0.18;
+  --color-glow-opacity-b: 0.07;
+  --color-shadow: 0 0 0;
+  color-scheme: dark;
+}
+
+[data-theme='stargazer-dusk'] {
+  --color-obsidian: 14 17 27;
+  --color-charcoal: 25 31 46;
+  --color-surface: 19 23 36;
+  --color-elevated: 34 41 60;
+  --color-burgundy: 154 81 104;
+  --color-burgundy-hover: 174 96 121;
+  --color-burgundy-subtle: 55 31 46;
+  --color-ivory: 239 240 244;
+  --color-ivory-muted: 184 189 204;
+  --color-ivory-subtle: 129 138 158;
+  --color-on-accent: 250 246 248;
+  --color-rose-dusty: 212 180 140;
+  --color-sage: 138 162 184;
+  --color-sage-subtle: 27 38 52;
+  --color-hairline: 43 51 72;
+  --color-glow-a: 154 81 104;
+  --color-glow-b: 212 180 140;
+  --color-glow-opacity-a: 0.14;
+  --color-glow-opacity-b: 0.07;
+  --color-shadow: 0 0 0;
+  color-scheme: dark;
+}
+
+[data-theme='parisian-cafe'] {
+  --color-obsidian: 22 17 15;
+  --color-charcoal: 37 28 25;
+  --color-surface: 29 22 20;
+  --color-elevated: 48 36 32;
+  --color-burgundy: 158 82 78;
+  --color-burgundy-hover: 179 97 92;
+  --color-burgundy-subtle: 60 33 31;
+  --color-ivory: 245 236 226;
+  --color-ivory-muted: 199 182 167;
+  --color-ivory-subtle: 146 129 116;
+  --color-on-accent: 252 246 240;
+  --color-rose-dusty: 224 180 150;
+  --color-sage: 150 156 128;
+  --color-sage-subtle: 40 42 33;
+  --color-hairline: 61 47 41;
+  --color-glow-a: 158 82 78;
+  --color-glow-b: 224 180 150;
+  --color-glow-opacity-a: 0.15;
+  --color-glow-opacity-b: 0.07;
+  --color-shadow: 0 0 0;
+  color-scheme: dark;
+}
+
+[data-theme='slow-dance'] {
+  --color-obsidian: 20 16 19;
+  --color-charcoal: 35 27 33;
+  --color-surface: 27 21 25;
+  --color-elevated: 46 36 43;
+  --color-burgundy: 140 67 85;
+  --color-burgundy-hover: 162 80 100;
+  --color-burgundy-subtle: 55 29 38;
+  --color-ivory: 242 234 229;
+  --color-ivory-muted: 194 179 182;
+  --color-ivory-subtle: 142 126 131;
+  --color-on-accent: 251 245 244;
+  --color-rose-dusty: 207 160 174;
+  --color-sage: 147 161 153;
+  --color-sage-subtle: 35 43 40;
+  --color-hairline: 58 46 54;
+  --color-glow-a: 140 67 85;
+  --color-glow-b: 207 160 174;
+  --color-glow-opacity-a: 0.15;
+  --color-glow-opacity-b: 0.07;
+  --color-shadow: 0 0 0;
+  color-scheme: dark;
+}
+
+[data-theme='blush-letters'] {
+  --color-obsidian: 250 241 239;
+  --color-charcoal: 255 249 247;
+  --color-surface: 244 232 229;
+  --color-elevated: 239 224 220;
+  --color-burgundy: 154 67 84;
+  --color-burgundy-hover: 132 55 70;
+  --color-burgundy-subtle: 245 224 226;
+  --color-ivory: 43 29 30;
+  --color-ivory-muted: 102 78 79;
+  --color-ivory-subtle: 142 117 118;
+  --color-on-accent: 255 249 248;
+  --color-rose-dusty: 168 82 94;
+  --color-sage: 89 116 96;
+  --color-sage-subtle: 226 236 227;
+  --color-hairline: 226 205 201;
+  --color-glow-a: 204 128 138;
+  --color-glow-b: 214 166 146;
+  --color-glow-opacity-a: 0.14;
+  --color-glow-opacity-b: 0.1;
+  --color-shadow: 68 38 40;
+  color-scheme: light;
+}
+
+[data-theme='sunset-picnic'] {
+  --color-obsidian: 250 243 234;
+  --color-charcoal: 255 251 245;
+  --color-surface: 244 234 221;
+  --color-elevated: 239 226 211;
+  --color-burgundy: 166 82 66;
+  --color-burgundy-hover: 143 68 54;
+  --color-burgundy-subtle: 246 228 218;
+  --color-ivory: 42 31 26;
+  --color-ivory-muted: 102 82 70;
+  --color-ivory-subtle: 140 119 104;
+  --color-on-accent: 255 250 244;
+  --color-rose-dusty: 168 118 62;
+  --color-sage: 97 120 96;
+  --color-sage-subtle: 226 236 223;
+  --color-hairline: 224 208 190;
+  --color-glow-a: 212 132 104;
+  --color-glow-b: 214 172 106;
+  --color-glow-opacity-a: 0.13;
+  --color-glow-opacity-b: 0.1;
+  --color-shadow: 64 42 28;
+  color-scheme: light;
+}
+
+[data-theme='winter-love'] {
+  --color-obsidian: 18 13 20;
+  --color-charcoal: 34 24 34;
+  --color-surface: 25 18 26;
+  --color-elevated: 45 32 44;
+  --color-burgundy: 181 69 92;
+  --color-burgundy-hover: 204 84 108;
+  --color-burgundy-subtle: 64 25 38;
+  --color-ivory: 245 242 244;
+  --color-ivory-muted: 204 190 198;
+  --color-ivory-subtle: 148 133 144;
+  --color-on-accent: 255 248 250;
+  --color-rose-dusty: 229 169 184;
+  --color-sage: 184 206 219;
+  --color-sage-subtle: 32 42 50;
+  --color-hairline: 58 43 56;
+  --color-glow-a: 181 69 92;
+  --color-glow-b: 184 206 219;
+  --color-glow-opacity-a: 0.17;
+  --color-glow-opacity-b: 0.11;
+  --color-shadow: 0 0 0;
+  color-scheme: dark;
+}
+
+@layer base {
+  html {
+    background-color: rgb(var(--color-obsidian));
+    color: rgb(var(--color-ivory));
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: rgb(var(--color-obsidian));
+    background-image:
+      radial-gradient(circle at 18% 10%, rgb(var(--color-glow-a) / var(--color-glow-opacity-a)), transparent 44%),
+      radial-gradient(circle at 86% 85%, rgb(var(--color-glow-b) / var(--color-glow-opacity-b)), transparent 42%);
+    background-attachment: fixed;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    letter-spacing: -0.01em;
+  }
+}
+
+@layer components {
+  .sanctuary-panel {
+    @apply bg-charcoal border border-hairline rounded-lg transition-colors;
+  }
+
+  .sanctuary-panel-subtle {
+    @apply bg-surface border border-hairline rounded-lg transition-colors;
+  }
+
+  .sanctuary-input {
+    @apply w-full rounded-md border border-hairline bg-obsidian px-3.5 py-2.5 text-sm text-ivory placeholder:text-ivory-subtle focus:border-rose-dusty focus:outline-none focus:ring-1 focus:ring-rose-dusty/40 transition-colors;
+  }
+
+  .sanctuary-label {
+    @apply block text-xs font-medium uppercase tracking-[0.1em] text-ivory-muted mb-1.5;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-md bg-burgundy px-4 py-2.5 text-sm font-medium text-on-accent hover:bg-burgundy-hover focus:outline-none focus:ring-2 focus:ring-rose-dusty/50 disabled:opacity-50 disabled:cursor-not-allowed transition-colors;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-md border border-hairline bg-elevated px-4 py-2.5 text-sm font-medium text-ivory hover:border-ivory-subtle hover:bg-charcoal focus:outline-none focus:ring-2 focus:ring-ivory/20 disabled:opacity-50 disabled:cursor-not-allowed transition-colors;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-md px-3 py-2 text-sm font-medium text-ivory-muted hover:text-ivory hover:bg-elevated focus:outline-none transition-colors;
+  }
+
+  .btn-danger {
+    @apply inline-flex items-center justify-center gap-2 rounded-md border border-burgundy/60 bg-burgundy-subtle px-4 py-2.5 text-sm font-medium text-rose-dusty hover:bg-burgundy hover:text-on-accent focus:outline-none disabled:opacity-50 disabled:cursor-not-allowed transition-colors;
+  }
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgb(var(--color-obsidian));
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgb(var(--color-hairline));
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(var(--color-ivory-subtle));
+}
+
+/* --- Winter Love Ambient Snow & Hearts --- */
+@keyframes hideout-snowfall {
+  0% {
+    transform: translate3d(0, -10vh, 0);
+    opacity: 0;
+  }
+  10% {
+    opacity: var(--flake-opacity, 0.65);
+  }
+  50% {
+    transform: translate3d(var(--flake-drift, 18px), 50vh, 0);
+  }
+  90% {
+    opacity: var(--flake-opacity, 0.65);
+  }
+  100% {
+    transform: translate3d(calc(var(--flake-drift, 18px) * -0.5), 110vh, 0);
+    opacity: 0;
+  }
+}
+
+@keyframes hideout-heart-float {
+  0% {
+    transform: translate3d(0, 108vh, 0) scale(0.85) rotate(-6deg);
+    opacity: 0;
+  }
+  12% {
+    opacity: var(--heart-opacity, 0.42);
+  }
+  50% {
+    transform: translate3d(var(--heart-drift, 22px), 52vh, 0) scale(1) rotate(8deg);
+  }
+  88% {
+    opacity: var(--heart-opacity, 0.42);
+  }
+  100% {
+    transform: translate3d(calc(var(--heart-drift, 22px) * -0.6), -10vh, 0) scale(0.9) rotate(-8deg);
+    opacity: 0;
+  }
+}
+
+@keyframes hideout-petal-fall {
+  0% {
+    transform: translate3d(0, -12vh, 0) rotate(0deg);
+    opacity: 0;
+  }
+  12% { opacity: 0.6; }
+  55% { transform: translate3d(var(--petal-drift, 24px), 54vh, 0) rotate(150deg); }
+  88% { opacity: 0.55; }
+  100% {
+    transform: translate3d(calc(var(--petal-drift, 24px) * -0.5), 112vh, 0) rotate(320deg);
+    opacity: 0;
+  }
+}
+
+@keyframes hideout-firefly-glow {
+  0%, 100% { opacity: 0.12; transform: scale(0.7); }
+  48% { opacity: 0.9; transform: scale(1.35); }
+}
+
+@keyframes hideout-aurora-drift {
+  0%, 100% { background-position: 0% 50%; transform: translateX(-3%) rotate(-2deg); }
+  50% { background-position: 100% 50%; transform: translateX(3%) rotate(2deg); }
+}
+
+.hideout-snowflake {
+  position: absolute;
+  top: 0;
+  border-radius: 9999px;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.95) 0%, rgba(184, 206, 219, 0.55) 65%, transparent 100%);
+  box-shadow: 0 0 6px rgba(184, 206, 219, 0.4);
+  will-change: transform, opacity;
+  animation-name: hideout-snowfall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+.hideout-heart {
+  position: absolute;
+  top: 0;
+  will-change: transform, opacity;
+  animation-name: hideout-heart-float;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+
+.hideout-petal {
+  position: absolute;
+  top: 0;
+  color: #e8a7b3;
+  text-shadow: 0 0 10px rgba(209, 127, 149, 0.38);
+  will-change: transform, opacity;
+  animation-name: hideout-petal-fall;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+
+.hideout-firefly {
+  position: absolute;
+  border-radius: 9999px;
+  background: #e6d887;
+  box-shadow: 0 0 8px 2px rgba(222, 209, 115, 0.7);
+  will-change: transform, opacity;
+  animation-name: hideout-firefly-glow;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+
+.hideout-aurora {
+  position: absolute;
+  inset: -35% -15%;
+  opacity: 0.4;
+  filter: blur(40px);
+  background: linear-gradient(125deg, transparent 26%, rgba(87, 181, 151, 0.48) 42%, rgba(142, 106, 184, 0.4) 54%, rgba(199, 111, 143, 0.3) 63%, transparent 76%);
+  background-size: 220% 160%;
+  will-change: transform, background-position;
+  animation: hideout-aurora-drift 24s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hideout-snowflake,
+  .hideout-heart {
+    display: none;
+  }
+
+  .hideout-petal,
+  .hideout-firefly,
+  .hideout-aurora {
+    display: none;
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "HideOUT-connect",
+  "short_name": "HideOUT",
+  "description": "Your world. Your person. Your HideOUT.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#111315",
+  "theme_color": "#111315",
+  "icons": [
+    {
+      "src": "/hideout-mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
